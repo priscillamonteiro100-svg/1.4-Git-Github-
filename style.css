@@ -1,0 +1,88 @@
+/* ----- STYLES GLOBAUX ----- */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+h1, h2, h3 {
+    margin-top: 0;
+}
+
+/* ----- HEADER ----- */
+header {
+    background-color: #ff4b6e;
+    color: white;
+    text-align: center;
+    padding: 35px 10px;
+}
+
+header h1 {
+    font-size: 2.4rem;
+    margin: 0;
+}
+
+header p {
+    margin-top: 10px;
+    font-size: 1.1rem;
+}
+
+/* ----- CONTENU PRINCIPAL ----- */
+main {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 0 15px 40px;
+}
+
+section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+h2 {
+    color: #ff4b6e;
+}
+
+/* ----- BADGES ----- */
+.badge {
+    display: inline-block;
+    background-color: #ffe4eb;
+    color: #ff4b6e;
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-size: 0.9rem;
+    margin-right: 8px;
+}
+
+/* ----- GRID DES CARTES ----- */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+}
+
+.card {
+    background-color: #fff;
+    padding: 18px;
+    border-radius: 8px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+}
+
+.card h3 {
+    color: #ff4b6e;
+    margin-top: 0;
+    font-size: 1.2rem;
+}
+
+/* ----- FOOTER ----- */
+footer {
+    text-align: center;
+    font-size: 0.9rem;
+    padding: 15px;
+    color: #777;
+    margin-top: 20px;
+}
